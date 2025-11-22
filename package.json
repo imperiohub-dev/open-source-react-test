@@ -1,0 +1,28 @@
+{
+  "name": "imperiohub-frontend-arena",
+  "version": "1.0.0",
+  "description": "ImperioHub Frontend Challenge Arena - A public repository for evaluating frontend candidates",
+  "type": "module",
+  "scripts": {
+    "scan": "node scripts/generate-index.js",
+    "build-index": "node scripts/generate-index.js",
+    "preview-index": "npx serve public",
+    "lint:candidates": "node scripts/validate-structure.js"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "frontend",
+    "challenge",
+    "recruitment",
+    "assessment"
+  ],
+  "author": "ImperioHub",
+  "license": "MIT",
+  "devDependencies": {
+    "chalk": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ImperioHub Frontend Challenge Arena - Galería de proyectos de candidatos">
+    <title>ImperioHub - Frontend Challenge Arena</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">
+                    <span class="logo-icon">🏟️</span>
+                    <span class="logo-text">ImperioHub</span>
+                </h1>
+                <p class="subtitle">Frontend Challenge Arena</p>
+            </div>
+            <div class="header-stats">
+                <div class="stat">
+                    <span class="stat-number" id="totalProjects">0</span>
+                    <span class="stat-label">Proyectos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="totalCandidates">0</span>
+                    <span class="stat-label">Candidatos</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="intro">
+                <h2>Bienvenido a la Arena de Evaluación Frontend</h2>
+                <p>
+                    Este es un espacio público donde desarrolladores demuestran sus habilidades construyendo
+                    proyectos reales en React. Explora los proyectos, revisa el código, y aprende de otros.
+                </p>
+                <div class="cta-buttons">
+                    <a href="https://github.com/rcygm/open-source-react-test" class="btn btn-primary" target="_blank">
+                        📚 Ver Repositorio
+                    </a>
+                    <a href="https://github.com/rcygm/open-source-react-test#-cómo-participar" class="btn btn-secondary" target="_blank">
+                        🚀 Participar
+                    </a>
+                </div>
+            </section>
+
+            <section class="filters">
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Buscar por nombre, email o tecnología..."
+                        class="search-input"
+                    >
+                </div>
+                <div class="filter-chips" id="filterChips">
+                    <button class="chip active" data-filter="all">Todos</button>
+                    <!-- Los chips de tecnologías se generarán dinámicamente -->
+                </div>
+            </section>
+
+            <section class="projects-grid" id="projectsGrid">
+                <!-- Los proyectos se cargarán dinámicamente aquí -->
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Cargando proyectos...</p>
+                </div>
+            </section>
+
+            <section class="empty-state" id="emptyState" style="display: none;">
+                <div class="empty-icon">📭</div>
+                <h3>No hay proyectos todavía</h3>
+                <p>Sé el primero en demostrar tus habilidades frontend.</p>
+                <a href="https://github.com/rcygm/open-source-react-test#-cómo-participar" class="btn btn-primary" target="_blank">
+                    Crear mi proyecto
+                </a>
+            </section>
+
+            <section class="no-results" id="noResults" style="display: none;">
+                <div class="empty-icon">🔍</div>
+                <h3>No se encontraron resultados</h3>
+                <p>Intenta con otros términos de búsqueda o filtros.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Hecho con 💙 por <strong>ImperioHub</strong></p>
+            <p class="footer-links">
+                <a href="https://github.com/rcygm/open-source-react-test" target="_blank">GitHub</a>
+                <span>•</span>
+                <a href="https://github.com/rcygm/open-source-react-test/blob/main/REQUIREMENTS.md" target="_blank">Requisitos</a>
+                <span>•</span>
+                <a href="https://github.com/rcygm/open-source-react-test/issues" target="_blank">Soporte</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
